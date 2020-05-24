@@ -2,7 +2,7 @@
 
 ## Special Number
 
-![](https://drive.google.com/file/d/18tHmt3zq3v8NCGce8IWuE7fE-N1hiv3_/view?usp=sharing)
+![](https://github.com/Long-ThanhLe/Advanced-Digital-Logic-Design-Project/blob/master/Images/Special_Num.PNG)
 
 ## Special Case for ADD
 
